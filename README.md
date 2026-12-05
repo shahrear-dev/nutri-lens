@@ -8,8 +8,8 @@ Nutri-Lens is a Bangla-first food label explainer for packaged food in Banglades
 - **Competition:** Aethermind 2026, Round 1 (organised by BRAC University Computer Club)
 - **Category:** 2.3 Daily Goods (FMCG) and Retail
 - **SDG:** 12, Responsible Consumption and Production, **Target 12.8** (people have the relevant information and awareness to make responsible choices). Secondary, indirect link: SDG 3, Target 3.4.
-- **Live prototype:** [LIVE LINK]
-- **Pitch video:** [YOUTUBE LINK]
+- **Live prototype:** (https://nutri-lens1-gamma.vercel.app/)
+- **Pitch video:** (https://youtu.be/uv9knFAy9yo)
  
 > **Honest status: this is a frontend-only Round 1 prototype.** All 13 product records are invented demo data. Reading a label photo is **simulated** (it returns a sample record that the user can edit, and the app says so on screen). There is no real OCR, no product verification, no backend, no database and no AI/ML model. Nothing here is medical advice. Details: [SIMULATED.md](./SIMULATED.md).
  
