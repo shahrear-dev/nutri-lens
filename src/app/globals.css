@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-feature-settings: "kern", "liga";
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight text-brand-950;
+  }
+  :focus-visible {
+    outline: 3px solid #5aa87f;
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: #d6f27a;
+    color: #0b3326;
+  }
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+  /* Browsers default fieldsets to min-width: min-content, which lets wide tables burst out of the page on phones. */
+  fieldset {
+    min-width: 0;
+  }
+}
+
+@layer components {
+  /* Heavy rule borrowed from the nutrition label: used to open a section. */
+  .label-rule {
+    border-top: 6px solid #0b3326;
+  }
+  .label-rule-thin {
+    border-top: 2px solid #0b3326;
+  }
+  .field {
+    @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-ink-mute transition-colors;
+  }
+  .field:hover {
+    border-color: #93c8a6;
+  }
+  .field:focus {
+    @apply border-brand-500 outline-none ring-2 ring-brand-200;
+  }
+  .field[aria-invalid="true"] {
+    border-color: #b45309;
+    background: #fffaf0;
+  }
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+}
+
+/* The scan line plays once on the landing hero and is removed for people who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
